@@ -1,0 +1,38 @@
+# ============================================================
+# Terraform .gitignore
+# ============================================================
+
+# Local .terraform directory (provider plugins - large binary files)
+.terraform/
+.terraform.lock.hcl
+
+# Terraform state files (may contain sensitive data)
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Terraform variable files that may contain secrets
+*.tfvars.json
+# Uncomment below if your tfvars contain secrets (keep terraform.tfvars only for assignments)
+# terraform.tfvars
+
+# Override files (local overrides)
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Terraform plan output (binary)
+*.tfplan
+
+# CLI configuration files
+.terraformrc
+terraform.rc
+
+# OS generated files
+.DS_Store
+Thumbs.db
